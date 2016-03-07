@@ -1,1 +1,10 @@
-Welcome to the Google-Play-Music-Desktop-Player-UNOFFICIAL- wiki!
+Welcome to the Google Play Music Desktop Player (Unofficial) wiki!
+
+Useful Links:
+
+[Official Website](http://www.googleplaymusicdesktopplayer.com/)
+
+[Github Releases](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/releases)
+
+[FAQ](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/wiki/FAQ)
+
