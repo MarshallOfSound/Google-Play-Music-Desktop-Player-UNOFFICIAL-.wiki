@@ -22,7 +22,7 @@ Not at the moment, it's something I'm always looking into though
 
 ## No audio output on Arch?
 
-If using PulseAudio soundsystem, make sure the "sink" used by the player app is not muted.
+If you are using the PulseAudio soundsystem, make sure the "sink" used by the player app is not muted.
 
 1. Use 'pacmd list-sink-inputs' to list sinks. Find the corresponding one to the app.
 2. Unmute the index listed under previous step using 'pacmd set-sink-input-mute your-index-here false'.
