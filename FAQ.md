@@ -19,3 +19,12 @@ Not at the moment, it's something I'm always looking into though
 1. Verify that you downloaded it from the official website and not from some other place
 2. Click `More Info`
 3. Click `Run Anyway`
+
+## No audio output on Arch?
+
+If using PulseAudio soundsystem, make sure the "sink" used by the player app is not muted.
+
+1. Use 'pacmd list-sink-inputs' to list sinks. Find the corresponding one to the app.
+2. Unmute the index listed under previous step using 'pacmd set-sink-input-mute your-index-here false'.
+
+For more info, see [Arch PulseAudio docs](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Muted_audio_device)
