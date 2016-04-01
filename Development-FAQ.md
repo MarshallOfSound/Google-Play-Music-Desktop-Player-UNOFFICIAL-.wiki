@@ -4,7 +4,7 @@
 
 ### All Platforms
 
-**Node.js:** `4.4.X`
+**Node.js:** `4.4.X`  
 **NPM:** `3.X.X`
 
 ### Platform Specific
@@ -19,20 +19,20 @@
 #### Linux
 **There is a nice long list of dependencies here:**
 **NOTE:** *Lots come standard and these are the dependency names for Ubuntu*
-* rpm
-* fakeroot
-* dpkg
-* libdbus-1-dev
-* libglib2.0-dev
-* libexpat1-dev
-* libx32gcc-4.8-dev
-* libc6-dev-i386
-* gcc-4.8-multilib
-* g++-4.8-multilib
-* libdbus-1-dev:i386
-* libexpat1-dev:i386
-* build-essential
-* g++
+* rpm  
+* fakeroot  
+* dpkg  
+* libdbus-1-dev  
+* libglib2.0-dev  
+* libexpat1-dev  
+* libx32gcc-4.8-dev  
+* libc6-dev-i386  
+* gcc-4.8-multilib  
+* g++-4.8-multilib  
+* libdbus-1-dev:i386  
+* libexpat1-dev:i386  
+* build-essential  
+* g++  
 
 Or for lazy people  
 ```bash
