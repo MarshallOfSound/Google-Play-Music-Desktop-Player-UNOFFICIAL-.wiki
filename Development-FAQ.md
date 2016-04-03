@@ -1,25 +1,26 @@
-# Getting Started
+# Development FAQ
 
 ## Dependencies
 
 ### All Platforms
 
-**Node.js:** `4.4.X`  
-**NPM:** `3.X.X`
+* Node.js: `4.4.X`  
+* NPM: `3.X.X`
 
 ### Platform Specific
 
-#### Windows
-* C++ Compilers (Easiest way to get these working is to install [Visual Studio 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
-* [Python 2.7](https://www.python.org/downloads/release/python-2710/)
+__Windows__
+> * C++ Compilers (Easiest way to get these working is to install [Visual Studio 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+> * [Python 2.7](https://www.python.org/downloads/release/python-2710/)
 
-#### OS X
-* [NVM](https://github.com/creationix/nvm) *Not a requirement per say but it is very useful for getting `node`*
+__OS X__
+> * [NVM](https://github.com/creationix/nvm) *Not a requirement per say but it is very useful for getting `node`*
 
-#### Linux
-**There is a nice long list of dependencies here:**
+__Linux__
+
 **NOTE:** *Lots come standard and these are the dependency names for Ubuntu*
-* rpm  
+
+> * rpm  
 * fakeroot  
 * dpkg  
 * libdbus-1-dev  
