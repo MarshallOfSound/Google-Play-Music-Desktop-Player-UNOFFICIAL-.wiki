@@ -29,6 +29,11 @@ _AKA: Any form of the sign in screen ends up being stuck white_
 3. Click `Run Anyway`
 
 --------
+### Can we get some of that offline storage goodness that the android app has?
+No. :laughing: 
+It is not currently possible until Google release an official API
+
+--------
 ### No audio output on Arch?
 
 If you are using the PulseAudio soundsystem, make sure the "sink" used by the player app is not muted.
