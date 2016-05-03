@@ -42,3 +42,8 @@ If you are using the PulseAudio soundsystem, make sure the "sink" used by the pl
 2. Unmute the index listed under previous step using 'pacmd set-sink-input-mute your-index-here false'.
 
 For more info, see [Arch PulseAudio docs](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Muted_audio_device)
+
+--------
+### Can update notifications be disabled?
+Updates normally include fixes for BREAKING bugs caused by changes in Google's implementation of the service.
+This means that until you update your experience will not be the best it can be. Therefore, it is crucial that the update checking stays on.
