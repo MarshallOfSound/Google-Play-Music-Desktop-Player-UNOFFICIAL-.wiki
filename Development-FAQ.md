@@ -12,6 +12,7 @@
 __Windows__
 > * C++ Compilers (Easiest way to get these working is to install [Visual Studio 2015](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 > * [Python 2.7](https://www.python.org/downloads/release/python-2710/)
+> * [Bonjour SDK for Windows](https://developer.apple.com/bonjour/)
 
 __OS X__
 > * [NVM](https://github.com/creationix/nvm) *Not a requirement per say but it is very useful for getting `node`*
@@ -20,24 +21,24 @@ __Linux__
 
 **NOTE:** *Lots come standard and these are the dependency names for Ubuntu*
 
-> * rpm  
-* fakeroot  
-* dpkg  
-* libdbus-1-dev  
-* libglib2.0-dev  
-* libexpat1-dev  
-* libx32gcc-4.8-dev  
-* libc6-dev-i386  
-* gcc-4.8-multilib  
-* g++-4.8-multilib  
-* libdbus-1-dev:i386  
-* libexpat1-dev:i386  
-* build-essential  
-* g++  
+> * g++-multilib
+* lib32z1
+* lib32ncurses5
+* lib32bz2-1.0
+* rpm
+* fakeroot
+* dpkg
+* libdbus-1-dev
+* libx11-dev
+* g++
+* libavahi-compat-libdnssd-dev
+* gcc-4.8-multilib
+* g++-4.8-multilib
+* libnotify4
 
 Or for lazy people  
 ```bash
-sudo apt-get install rpm fakeroot dpkg libdbus-1-dev libglib2.0-dev libexpat1-dev libx32gcc-4.8-dev libc6-dev-i386 gcc-4.8-multilib g++-4.8-multilib libdbus-1-dev:i386 libexpat1-dev:i386 build-essential g++
+sudo apt-get install g++-multilib lib32z1 lib32ncurses5 lib32bz2-1.0 rpm fakeroot dpkg libdbus-1-dev libx11-dev g++ libavahi-compat-libdnssd-dev gcc-4.8-multilib g++-4.8-multilib libnotify4
 ```
 
 ## Getting the project running
