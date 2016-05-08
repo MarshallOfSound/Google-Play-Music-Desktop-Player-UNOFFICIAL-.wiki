@@ -7,7 +7,8 @@
 
 --------
 ### Can you implement Chromecast?
-Not at the moment, it's something I'm always looking into though.
+
+_Currently this is in beta, but in the near future this will be published_
 
 --------
 ### I don't want to give your app my password!
