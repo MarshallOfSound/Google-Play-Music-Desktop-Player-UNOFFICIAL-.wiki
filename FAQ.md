@@ -1,5 +1,9 @@
 # FAQ
 
+### What happened to the EQ? The feature list says there's an EQ!
+
+Unfortunately there is a long standing bug in chromium that doesn't allow the EQ and Device Output selector to be used simultaneously. Here is just [just one of the issues with WebAudio](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/issues/1099#issuecomment-220669446). So until upstream bugs are fixed, the EQ has been disabled. 
+
 ### My media keys don't work!
 1. Remove the Google Music chrome extension if you have it, and then visit `chrome://restart`
 2. If you have keyboard specific software such as Intellitype or SetPoint, disable it and try your media keys.
