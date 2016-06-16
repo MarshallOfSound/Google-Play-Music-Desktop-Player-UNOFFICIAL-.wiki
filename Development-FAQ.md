@@ -15,7 +15,7 @@ __Windows__
 > * [Bonjour SDK for Windows](https://developer.apple.com/bonjour/)
 
 __OS X__
-> * [NVM](https://github.com/creationix/nvm) *Not a requirement per say but it is very useful for getting `node`*
+> * [NVM](https://github.com/creationix/nvm) *Not a requirement per se but it is very useful for getting `node`*
 
 __Linux__
 
