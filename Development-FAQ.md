@@ -4,7 +4,7 @@
 
 ### All Platforms
 
-* Node.js: `4.4.X`  
+* Node.js: `6.2.X`  
 * NPM: `3.X.X`
 
 ### Platform Specific
