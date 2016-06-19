@@ -14,6 +14,8 @@ __Windows__
 > * [Python 2.7](https://www.python.org/downloads/release/python-2710/)
 > * [Bonjour SDK for Windows](https://developer.apple.com/bonjour/)
 
+You can easily set up the dependencies on windows by running [this powershell script](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/vendor/setup_window.ps1).
+
 __OS X__
 > * [NVM](https://github.com/creationix/nvm) *Not a requirement per se but it is very useful for getting `node`*
 
