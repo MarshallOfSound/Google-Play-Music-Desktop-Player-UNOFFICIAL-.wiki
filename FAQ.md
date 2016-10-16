@@ -14,7 +14,15 @@ Unfortunately there is a long standing bug in chromium that doesn't allow the EQ
 --------
 ### Can you implement Chromecast?
 
-_Currently this is in beta, but in the near future this will be published_
+It is implemented 👍 
+
+--------
+### How do I generate this debug zip file?
+
+1. Control + Shift + G (use command on a mac)
+2. Type in "DEBUG_INFO" into the input box
+3. Click "Let's Go"
+4. A folder should appear with the ZIP file
 
 --------
 ### I don't want to give your app my password!
