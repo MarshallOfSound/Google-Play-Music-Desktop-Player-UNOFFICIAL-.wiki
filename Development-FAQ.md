@@ -37,10 +37,11 @@ __Linux__
 * gcc-4.8-multilib
 * g++-4.8-multilib
 * libnotify4
+* libexpat1-dev
 
 Or for lazy people  
 ```bash
-sudo apt-get install g++-multilib lib32z1 lib32ncurses5 lib32bz2-1.0 rpm fakeroot dpkg libdbus-1-dev libx11-dev g++ libavahi-compat-libdnssd-dev gcc-4.8-multilib g++-4.8-multilib libnotify4
+sudo apt-get install g++-multilib lib32z1 lib32ncurses5 lib32bz2-1.0 rpm fakeroot dpkg libdbus-1-dev libx11-dev g++ libavahi-compat-libdnssd-dev gcc-4.8-multilib g++-4.8-multilib libnotify4 libexpat1-dev
 ```
 
 ## Getting the project running
