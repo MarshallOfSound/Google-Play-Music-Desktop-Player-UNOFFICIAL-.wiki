@@ -11,6 +11,8 @@ Unfortunately there is a long standing bug in chromium that doesn't allow the EQ
 2. If you have keyboard specific software such as Intellitype or SetPoint, disable it and try your media keys.
 3. They should work. If they don't, restart your computer. If they still don't, make an issue thread.
 
+For Logitech SetPoint you can also try https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/issues/1969
+
 --------
 ### Can you implement Chromecast?
 
