@@ -14,6 +14,12 @@ Unfortunately there is a long standing bug in chromium that doesn't allow the EQ
 For Logitech SetPoint you can also try https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/issues/1969
 
 --------
+### The UI Freezes after playing music!
+
+This is a known bug in the windows 10 notifications. For now there is no definite answer as to why it's happening, but turning off desktop notifications in GPM settings will fix the issue. 
+
+--------
+
 ### Can you implement Chromecast?
 
 It is implemented 👍 
