@@ -67,6 +67,11 @@ If you are using the PulseAudio soundsystem, make sure the "sink" used by the pl
 For more info, see [Arch PulseAudio docs](https://wiki.archlinux.org/index.php/PulseAudio/Troubleshooting#Muted_audio_device)
 
 --------
+### Can't close the window with i3 WM?
+
+Due to an [issue upstream with Electron](/electron/electron/issues/4696), you need to disable "Minimize To Tray" in "Desktop Settings", as i3 can't minimize, only destroy, the window. See [#270](../issues/270) for details.
+
+--------
 ### Can update notifications be disabled?
 Updates normally include fixes for BREAKING bugs caused by changes in Google's implementation of the service.
 This means that until you update your experience will not be the best it can be. Therefore, it is crucial that the update checking stays on.
