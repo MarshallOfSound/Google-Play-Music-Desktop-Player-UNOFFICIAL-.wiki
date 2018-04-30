@@ -75,3 +75,8 @@ Due to an [issue upstream with Electron](/electron/electron/issues/4696), you ne
 ### Can update notifications be disabled?
 Updates normally include fixes for BREAKING bugs caused by changes in Google's implementation of the service.
 This means that until you update your experience will not be the best it can be. Therefore, it is crucial that the update checking stays on.
+
+--------
+### Is a Debian/Ubuntu repository exists ?
+Yes instructions on:
+https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/docs/Installation_On_Debian.md
