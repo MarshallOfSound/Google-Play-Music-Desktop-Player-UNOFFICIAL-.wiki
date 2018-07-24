@@ -77,6 +77,5 @@ Updates normally include fixes for BREAKING bugs caused by changes in Google's i
 This means that until you update your experience will not be the best it can be. Therefore, it is crucial that the update checking stays on.
 
 --------
-### Is a Debian/Ubuntu repository exists ?
-Yes instructions on:
-https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/docs/Installation_On_Debian.md
+### Does a Debian/Ubuntu repository exist?
+Yes. See the [Installation_On_Debian.md](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/docs/Installation_On_Debian.md) doc in the source code.
