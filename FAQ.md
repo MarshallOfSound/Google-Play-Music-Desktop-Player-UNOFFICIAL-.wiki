@@ -79,3 +79,22 @@ This means that until you update your experience will not be the best it can be.
 --------
 ### Does a Debian/Ubuntu repository exist?
 Yes. See the [Installation_On_Debian.md](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/docs/Installation_On_Debian.md) doc in the source code.
+
+--------
+### When I hit my Media Keys it doubles the action? (Windows)
+When Windows Media Service is enabled, both Windows Media Service and Google Play Music Desktop Player both look for when one of the media keys are pressed, causing for 2 actions to be done at once. Currently the only way to fix this is to turn off Windows Media Service.
+
+--------
+### Limitations within Discord Rich Presences
+* `Listening to Google Play Music Desktop Player`
+
+This is not possible due to 2 reasons. We are using the Discord Rich Presences API which is only meant to be used for Games, hence the use of Playing. If we wanted to get the Listening, like Spotify, we would have to use the Discord API, which would require some form of Partnership with Discord or sketchy way of using your token (Which is against Discord TOS).
+* `Playing Google Play Music Desktop Player` is too long
+
+This has to do with the name of the Application on Discord. Sadly, we are unable to use something like Google Play Music or Play Music due to Trademark Reasons.
+*  Album Art
+
+Due to limitations within the Discord Rich Presences API, they don't allow for images to be taken from 3rd Party sources or be made on the fly. Unlike Spotify, they have a partnership with discord allowing for them to provide the album art.
+* "Additional Features"
+
+Stuff like Additional features like `Play on Spotify`, `Spectate`, `Ask to Join` or in chat stuff are also only meant to be provided for Games/Spotify. This again would require some form of partnership with Discord.
