@@ -97,4 +97,4 @@ This has to do with the name of the Application on Discord. Sadly, we are unable
 Due to limitations within the Discord Rich Presences API, they don't allow for images to be taken from 3rd Party sources or be made on the fly. Unlike Spotify, they have a partnership with discord allowing for them to provide the album art.
 * "Additional Features"
 
-Stuff like Additional features like `Play on Spotify`, `Spectate`, `Ask to Join` or in chat stuff are also only meant to be provided for Games/Spotify. This again would require some form of partnership with Discord.
+Stuff like Additional features like `Play on Spotify`, `Spectate`, `Ask to Join` or in chat stuff are also only meant to be provided for Games/Spotify. As of recently this has been made open for game developers to have some of these features available public ally (Some require approval), but this would require some form of way that Google Play Music's can talk to each other to allow for them to play the game track / play together. 
