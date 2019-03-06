@@ -2,7 +2,8 @@
 
 
 ### Spotify-like theme for Google Play Music Desktop Player:
-
+![](https://camo.githubusercontent.com/4d934baa1043d6f94cb6aeb7b5125560497fd0ca/68747470733a2f2f726f6c6c652e7774662f67706d702d312e706e67)
+Download link:
 https://github.com/ronilaukkarinen/gpmdp-dark-theme
 
 To install:
