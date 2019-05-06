@@ -10,7 +10,7 @@
 ### Platform Specific
 
 __Windows__
-> * C++ Compilers (Easiest way to get these working is to install [Visual C++ Build Tools](http://landinghub.visualstudio.com/visual-cpp-build-tools)
+> * C++ Compilers (Easiest way to get these working is to install [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools)
 > * [Python 2.7](https://www.python.org/downloads/release/python-2710/)
 > * [Bonjour SDK for Windows](https://developer.apple.com/bonjour/)
 
