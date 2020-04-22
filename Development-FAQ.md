@@ -17,6 +17,8 @@ __Windows__
 
 You can easily set up the dependencies on windows by running [this powershell script](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/vendor/setup_window.ps1).
 
+Additionally, if you are building with support for the system media transport controls or other UWP/WinSDK features, it is recommended to update npm to a newer version, such as `6.14.4`, which properly builds these features.
+
 __OS X__
 > * [NVM](https://github.com/creationix/nvm) *Not a requirement per se but it is very useful for getting `node`*
 
