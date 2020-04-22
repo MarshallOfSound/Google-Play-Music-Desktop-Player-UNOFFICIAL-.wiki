@@ -10,9 +10,10 @@
 ### Platform Specific
 
 __Windows__
-> * C++ Compilers (Easiest way to get these working is to install [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools)
+> * MSVC 2015 C++ Compilers (Easiest way to get these working is to install [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools). Some packages in this project do not play nice with anything newer than 2015.)
 > * [Python 2.7](https://www.python.org/downloads/release/python-2710/)
 > * [Bonjour SDK for Windows](https://developer.apple.com/bonjour/)
+> * [Windows 10 SDK version 10.0.10586.212](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) (Only required if system media transport controls or other UWP and Windows SDK features are being used.)
 
 You can easily set up the dependencies on windows by running [this powershell script](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/blob/master/vendor/setup_window.ps1).
 
