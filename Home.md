@@ -4,7 +4,7 @@ Useful Links:
 
 [Official Website](http://www.googleplaymusicdesktopplayer.com/)
 
-[Github Releases](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/releases)
+[Github Releases](https://linkify.me/TNZUYFn)
 
 [FAQ](https://github.com/MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-/wiki/FAQ)
 
